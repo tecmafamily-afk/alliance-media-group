@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Alliance Media Group — one contract puts your brand on every platform of a Haitian media network: 201,000+ Facebook followers across Haiti, the United States and Chile." />
+    <link rel="icon" type="image/png" href="assets/logo-amg-640.png" />
+    <title>Alliance Media Group — Haitian Media Network Advertising</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --navy: #0a1628;
+        --navy-2: #101f38;
+        --navy-3: #16294a;
+        --gold: #c9a227;
+        --gold-soft: #e3c766;
+        --paper: #f6f3ec;
+        --paper-2: #efe9dc;
+        --ink: #14213a;
+        --ink-soft: #45536e;
+        --line: #d9d2c0;
+        --card: #fffdf8;
+        --on-navy: #f2eee3;
+        --on-navy-soft: #b9c2d4;
+        --radius: 14px;
+        --shadow: 0 18px 40px -18px rgba(10, 22, 40, 0.35);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --paper: #0a1628;
+          --paper-2: #0d1c33;
+          --ink: #f2eee3;
+          --ink-soft: #aeb9cc;
+          --line: #26385a;
+          --card: #101f38;
+          --shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.7);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { animation: none !important; transition: none !important; }
+      }
+      body {
+        margin: 0;
+        font-family: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--paper);
+        color: var(--ink);
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, .serif { font-family: "Fraunces", Georgia, serif; }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]), textarea { min-height: 2.25rem; }
+      a { color: inherit; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Top bar ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--navy) 94%, transparent);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid rgba(201, 162, 39, 0.35);
+      }
+      .topbar-in { display: flex; align-items: center; gap: 18px; min-height: 60px; }
+      .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--on-navy); }
+      .brand .logo { width: 44px; height: 44px; flex: none; display: block; border-radius: 50%; border: 1px solid rgba(201, 162, 39, 0.55); }
+      .brand .brand-words { display: flex; align-items: baseline; gap: 10px; }
+      .brand .mark {
+        font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.28rem;
+        letter-spacing: 0.02em; white-space: nowrap;
+      }
+      .brand .mark em { font-style: normal; color: var(--gold-soft); }
+      .brand .sub { font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--on-navy-soft); white-space: nowrap; }
+      nav.main { margin-left: auto; display: flex; align-items: center; gap: 4px; }
+      nav.main a {
+        color: var(--on-navy); text-decoration: none; font-size: 0.9rem; font-weight: 600;
+        padding: 10px 12px; border-radius: 8px; min-height: 44px; display: inline-flex; align-items: center;
+      }
+      nav.main a:hover { background: rgba(255,255,255,0.08); }
+      .lang-toggle {
+        display: inline-flex; margin-left: 10px; border: 1px solid rgba(201,162,39,0.6);
+        border-radius: 999px; overflow: hidden; flex: none;
+      }
+      .lang-toggle button {
+        appearance: none; border: 0; background: transparent; color: var(--on-navy-soft);
+        font: inherit; font-weight: 700; font-size: 0.82rem; padding: 8px 14px; cursor: pointer; min-height: 40px;
+      }
+      .lang-toggle button[aria-pressed="true"] { background: var(--gold); color: var(--navy); }
+      @media (max-width: 760px) {
+        nav.main a.navlink { display: none; }
+        .brand .sub { display: none; }
+      }
+
+      /* ---------- Hero ---------- */
+      .hero { background: var(--navy); color: var(--on-navy); position: relative; overflow: hidden; }
+      .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 0; align-items: stretch; }
+      .hero-copy { padding: 64px 40px 56px 0; display: flex; flex-direction: column; justify-content: center; }
+.hero-eyebrow {
+        color: var(--gold-soft); font-size: 0.78rem; font-weight: 700;
+        letter-spacing: 0.24em; text-transform: uppercase; margin: 0 0 18px;
+        display: flex; align-items: center; gap: 12px;
+      }
+      .hero-eyebrow::before { content: ""; width: 34px; height: 2px; background: var(--gold); display: inline-block; }
+      .hero h1 { font-size: clamp(2.3rem, 5.2vw, 3.7rem); line-height: 1.04; margin: 0 0 20px; font-weight: 600; }
+      .hero h1 .gold { color: var(--gold-soft); }
+      .hero p.lede { font-size: 1.13rem; color: var(--on-navy-soft); margin: 0 0 30px; max-width: 34rem; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        font-weight: 700; font-size: 0.98rem; text-decoration: none; border-radius: 10px;
+        padding: 13px 22px; min-height: 48px; cursor: pointer; border: 1px solid transparent;
+      }
+      .btn-gold { background: var(--gold); color: var(--navy); }
+      .btn-gold:hover { background: var(--gold-soft); }
+      .btn-ghost { border-color: rgba(242,238,227,0.4); color: var(--on-navy); background: transparent; }
+      .btn-ghost:hover { border-color: var(--gold-soft); color: var(--gold-soft); }
+      .hero-art { position: relative; min-height: 340px; }
+      .hero-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+      .hero-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--navy) 0%, transparent 26%); }
+      @media (max-width: 860px) {
+        .hero-grid { grid-template-columns: 1fr; }
+        .hero-copy { padding: 44px 0 34px; }
+        .hero-art { min-height: 240px; order: 2; }
+        .hero-art::after { background: linear-gradient(0deg, transparent 70%, var(--navy) 100%); }
+      }
+
+      /* ---------- Stats band ---------- */
+      .stats { background: var(--navy-2); color: var(--on-navy); border-top: 1px solid rgba(201,162,39,0.35); }
+      .stats-in { display: grid; grid-template-columns: repeat(4, 1fr); }
+      .stat { padding: 26px 22px; border-left: 1px solid rgba(242,238,227,0.12); }
+      .stat:first-child { border-left: 0; }
+      .stat .num { font-family: "Fraunces", Georgia, serif; font-size: clamp(1.7rem, 3.4vw, 2.5rem); font-weight: 700; color: var(--gold-soft); line-height: 1; }
+      .stat .lbl { margin-top: 8px; font-size: 0.85rem; color: var(--on-navy-soft); line-height: 1.4; }
+      @media (max-width: 760px) {
+        .stats-in { grid-template-columns: 1fr 1fr; }
+        .stat { border-top: 1px solid rgba(242,238,227,0.12); }
+        .stat:nth-child(-n+2) { border-top: 0; }
+        .stat:nth-child(odd) { border-left: 0; }
+      }
+
+      /* ---------- Sections ---------- */
+      section.block { padding: 72px 0; }
+      section.block.alt { background: var(--paper-2); }
+      .sec-head { max-width: 46rem; margin-bottom: 38px; }
+      .sec-head .kicker {
+        color: var(--gold); font-weight: 800; font-size: 0.76rem; letter-spacing: 0.22em;
+        text-transform: uppercase; margin: 0 0 12px;
+      }
+      @media (prefers-color-scheme: dark) { .sec-head .kicker { color: var(--gold-soft); } }
+      .sec-head h2 { font-size: clamp(1.8rem, 3.6vw, 2.5rem); line-height: 1.12; margin: 0 0 14px; font-weight: 600; }
+      .sec-head p { color: var(--ink-soft); font-size: 1.05rem; margin: 0; }
+
+      /* Network cards */
+      .net-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      @media (max-width: 900px) { .net-grid { grid-template-columns: 1fr; } }
+      .net-card {
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 26px 24px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 14px;
+      }
+      .net-card .plat-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+      .net-card h3 { font-size: 1.45rem; margin: 0; line-height: 1.15; }
+      .net-card .role { color: var(--ink-soft); font-size: 0.92rem; margin: 4px 0 0; }
+      .badge {
+        flex: none; font-size: 0.7rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;
+        border: 1px solid var(--gold); color: var(--gold); border-radius: 999px; padding: 5px 10px;
+      }
+      @media (prefers-color-scheme: dark) { .badge { color: var(--gold-soft); } }
+      .net-card .big { font-family: "Fraunces", Georgia, serif; font-size: 2.6rem; font-weight: 700; line-height: 1; }
+      .net-card .big small { font-size: 1rem; font-family: "Public Sans", sans-serif; font-weight: 600; color: var(--ink-soft); display: block; margin-top: 6px; letter-spacing: 0.04em; }
+      .net-card ul.channels { list-style: none; margin: 0; padding: 14px 0 0; border-top: 1px solid var(--line); display: grid; gap: 8px; font-size: 0.94rem; }
+      .net-card ul.channels li { display: flex; justify-content: space-between; gap: 10px; }
+      .net-card ul.channels li span:first-child { color: var(--ink-soft); }
+      .net-card ul.channels li span:last-child { font-weight: 700; text-align: right; }
+      .net-note { margin-top: 22px; color: var(--ink-soft); font-size: 0.95rem; max-width: 52rem; }
+
+      /* Services */
+      .svc-list { border-top: 1px solid var(--line); }
+      .svc {
+        display: grid; grid-template-columns: 64px 1fr 1.2fr; gap: 20px; align-items: baseline;
+        padding: 26px 4px; border-bottom: 1px solid var(--line);
+      }
+      .svc .n { font-family: "Fraunces", Georgia, serif; font-size: 1.5rem; font-weight: 700; color: var(--gold); }
+      @media (prefers-color-scheme: dark) { .svc .n { color: var(--gold-soft); } }
+      .svc h3 { font-size: 1.3rem; margin: 0; }
+      .svc p { margin: 0; color: var(--ink-soft); }
+      @media (max-width: 700px) { .svc { grid-template-columns: 44px 1fr; } .svc p { grid-column: 2; } }
+
+      /* Steps */
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; counter-reset: step; }
+      @media (max-width: 900px) { .steps { grid-template-columns: 1fr; } }
+      .step { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px; }
+      .step .step-n {
+        font-size: 0.74rem; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase;
+        color: var(--gold); margin: 0 0 10px;
+      }
+      @media (prefers-color-scheme: dark) { .step .step-n { color: var(--gold-soft); } }
+      .step h3 { margin: 0 0 8px; font-size: 1.25rem; }
+      .step p { margin: 0; color: var(--ink-soft); font-size: 0.97rem; }
+
+      /* Experience */
+      .exp { background: var(--navy); color: var(--on-navy); }
+      .exp .sec-head h2 { color: var(--on-navy); }
+      .exp .sec-head p { color: var(--on-navy-soft); }
+      .exp .sec-head .kicker { color: var(--gold-soft); }
+      .logo-wall { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 42px; }
+      @media (max-width: 900px) { .logo-wall { grid-template-columns: repeat(3, 1fr); } }
+      @media (max-width: 560px) { .logo-wall { grid-template-columns: repeat(2, 1fr); } }
+      .logo-tile {
+        background: #fff; border-radius: 12px; height: 110px;
+        display: flex; align-items: center; justify-content: center;
+        padding: 14px 16px; overflow: hidden;
+      }
+      .logo-tile img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+      .logo-tile.fill { padding: 0; }
+      .logo-tile.fill img { width: 100%; height: 100%; object-fit: cover; }
+      .logo-tile.dark { background: #000; }
+      .logo-tile.name-tile {
+        background: var(--navy-3); border: 1px solid rgba(201,162,39,0.45);
+        flex-direction: column; gap: 5px; text-align: center;
+      }
+      .logo-tile .t-name { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.02rem; color: var(--on-navy); letter-spacing: 0.05em; line-height: 1.2; }
+      .logo-tile .t-sub { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-soft); }
+      .exp-list { border-top: 1px solid rgba(242,238,227,0.16); }
+      .exp-row {
+        display: grid; grid-template-columns: 84px 230px 1fr; gap: 18px; align-items: baseline;
+        padding: 18px 2px; border-bottom: 1px solid rgba(242,238,227,0.16);
+      }
+      .exp-row .yr { font-family: "Fraunces", Georgia, serif; font-weight: 700; color: var(--gold-soft); font-size: 1.15rem; }
+      .exp-row .co { font-weight: 700; font-size: 1.05rem; line-height: 1.3; }
+      .exp-row .co small { display: block; font-weight: 500; color: var(--on-navy-soft); font-size: 0.85rem; margin-top: 3px; }
+      .exp-row p { margin: 0; color: var(--on-navy-soft); }
+      @media (max-width: 700px) {
+        .exp-row { grid-template-columns: 58px 1fr; }
+        .exp-row p { grid-column: 2; }
+      }
+      .exp-note { margin: 20px 0 0; font-size: 0.82rem; color: var(--on-navy-soft); opacity: 0.75; }
+
+      /* For media */
+      .media-split { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: start; }
+      @media (max-width: 900px) { .media-split { grid-template-columns: 1fr; } }
+      .terms { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border-top: 1px solid var(--line); }
+      .terms li { display: flex; gap: 16px; padding: 16px 2px; border-bottom: 1px solid var(--line); align-items: baseline; }
+      .terms .t-num { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 1.35rem; color: var(--gold); white-space: nowrap; min-width: 74px; }
+      @media (prefers-color-scheme: dark) { .terms .t-num { color: var(--gold-soft); } }
+      .terms p { margin: 0; }
+      .terms p strong { display: block; font-size: 1.02rem; }
+      .terms p span { color: var(--ink-soft); font-size: 0.94rem; }
+      .contract-box {
+        background: var(--navy); color: var(--on-navy); border-radius: var(--radius); padding: 28px 26px;
+        position: sticky; top: 84px;
+      }
+      .contract-box h3 { margin: 0 0 10px; font-size: 1.4rem; }
+      .contract-box p { color: var(--on-navy-soft); margin: 0 0 20px; font-size: 0.97rem; }
+      .contract-box .btn { width: 100%; margin-top: 10px; }
+      .contract-box .btn:first-of-type { margin-top: 0; }
+
+      /* Sectors */
+      .sectors { display: flex; flex-wrap: wrap; gap: 10px; }
+      .sectors span {
+        border: 1px solid var(--line); background: var(--card); border-radius: 999px;
+        padding: 10px 18px; font-weight: 600; font-size: 0.95rem;
+      }
+
+      /* Contact */
+      .contact-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 34px; align-items: start; }
+      @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }
+      .contact-info p { color: var(--ink-soft); }
+      .contact-info .mail-link { font-weight: 700; font-size: 1.08rem; word-break: break-all; }
+      form.quote { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px; box-shadow: var(--shadow); display: grid; gap: 16px; }
+      form.quote label { display: grid; gap: 6px; font-weight: 600; font-size: 0.92rem; }
+      form.quote input, form.quote select, form.quote textarea {
+        font: inherit; font-weight: 400; color: var(--ink); background: var(--paper);
+        border: 1px solid var(--line); border-radius: 9px; padding: 11px 13px; width: 100%;
+      }
+      form.quote textarea { min-height: 110px; resize: vertical; }
+      form.quote input:focus, form.quote select:focus, form.quote textarea:focus {
+        outline: 2px solid var(--gold); outline-offset: 1px; border-color: transparent;
+      }
+      .form-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+      @media (max-width: 560px) { .form-2col { grid-template-columns: 1fr; } }
+      .form-note { font-size: 0.85rem; color: var(--ink-soft); margin: 0; }
+
+      footer { background: var(--navy); color: var(--on-navy-soft); padding: 40px 0 46px; }
+      footer .foot-in { display: flex; flex-wrap: wrap; gap: 14px 30px; align-items: center; justify-content: space-between; }
+      footer .fbrand-wrap { display: inline-flex; align-items: center; gap: 12px; }
+      footer .flogo { width: 52px; height: 52px; display: block; border-radius: 50%; border: 1px solid rgba(201, 162, 39, 0.45); }
+      footer .fbrand { font-family: "Fraunces", Georgia, serif; font-size: 1.15rem; color: var(--on-navy); font-weight: 700; }
+      footer .fbrand em { font-style: normal; color: var(--gold-soft); }
+      footer p { margin: 0; font-size: 0.9rem; }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-in">
+        <a class="brand" href="#top" aria-label="Alliance Media Group">
+          <img class="logo" src="assets/logo-amg-640.png" alt="" width="640" height="640" />
+          <span class="brand-words">
+            <span class="mark">Alliance <em>Media</em> Group</span>
+            <span class="sub" data-en="New York · U.S.A." data-fr="New York · É.-U.">New York · U.S.A.</span>
+          </span>
+        </a>
+        <nav class="main" aria-label="Main">
+          <a class="navlink" href="#network" data-en="The Network" data-fr="Le réseau">The Network</a>
+          <a class="navlink" href="#experience" data-en="Experience" data-fr="Expérience">Experience</a>
+          <a class="navlink" href="#services" data-en="Services" data-fr="Services">Services</a>
+          <a class="navlink" href="#media" data-en="For Media" data-fr="Pour les médias">For Media</a>
+          <a class="navlink" href="#contact" data-en="Contact" data-fr="Contact">Contact</a>
+          <span class="lang-toggle" role="group" aria-label="Language / Langue">
+            <button type="button" id="lang-en" aria-pressed="true">EN</button>
+            <button type="button" id="lang-fr" aria-pressed="false">FR</button>
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow" data-en="Advertising network · Haitian diaspora" data-fr="Réseau publicitaire · Diaspora haïtienne">Advertising network · Haitian diaspora</p>
+            <h1 data-en="One contract. Your brand on <span class='gold'>every screen</span> of the network." data-fr="Un seul contrat. Votre marque sur <span class='gold'>tous les écrans</span> du réseau.">One contract. Your brand on <span class="gold">every screen</span> of the network.</h1>
+            <p class="lede" data-en="Alliance Media Group brings together Haitian media platforms followed in Haiti, the United States and Chile. Sign once — your product is presented across the entire network, in French and Creole, by voices the community already trusts." data-fr="Alliance Media Group réunit des plateformes médiatiques haïtiennes suivies en Haïti, aux États-Unis et au Chili. Vous signez une fois — votre produit est présenté sur tout le réseau, en français et en créole, par des voix que la communauté connaît déjà.">Alliance Media Group brings together Haitian media platforms followed in Haiti, the United States and Chile. Sign once — your product is presented across the entire network, in French and Creole, by voices the community already trusts.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-gold" href="#contact" data-en="Request a quote" data-fr="Demander un devis">Request a quote</a>
+              <a class="btn btn-ghost" href="#media" data-en="Join the network" data-fr="Rejoindre le réseau">Join the network</a>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <img src="assets/hero-network.webp" alt="" />
+          </div>
+        </div>
+      </div>
+
+      <!-- STATS -->
+      <div class="stats">
+        <div class="wrap stats-in">
+          <div class="stat">
+            <div class="num">201K+</div>
+            <div class="lbl" data-en="Combined Facebook followers across the network" data-fr="Abonnés Facebook combinés sur tout le réseau">Combined Facebook followers across the network</div>
+          </div>
+          <div class="stat">
+            <div class="num">3</div>
+            <div class="lbl" data-en="Platforms at launch — and the network is growing" data-fr="Plateformes au lancement — et le réseau grandit">Platforms at launch — and the network is growing</div>
+          </div>
+          <div class="stat">
+            <div class="num">3</div>
+            <div class="lbl" data-en="Audience hubs: Haiti, the United States and Chile" data-fr="Pôles d'audience : Haïti, États-Unis et Chili">Audience hubs: Haiti, the United States and Chile</div>
+          </div>
+          <div class="stat">
+            <div class="num">1</div>
+            <div class="lbl" data-en="Single agreement covers every platform in the network" data-fr="Un seul accord couvre toutes les plateformes du réseau">Single agreement covers every platform in the network</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- NETWORK -->
+      <section class="block" id="network">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="kicker" data-en="The network" data-fr="Le réseau">The network</p>
+            <h2 data-en="Platforms the diaspora already follows" data-fr="Des plateformes que la diaspora suit déjà">Platforms the diaspora already follows</h2>
+            <p data-en="Every campaign runs on all registered platforms at once. These are the founding members of the network — real, verifiable figures, declared by each platform." data-fr="Chaque campagne est diffusée sur toutes les plateformes inscrites en même temps. Voici les membres fondateurs du réseau — des chiffres réels et vérifiables, déclarés par chaque plateforme.">Every campaign runs on all registered platforms at once. These are the founding members of the network — real, verifiable figures, declared by each platform.</p>
+          </div>
+          <div class="net-grid">
+            <article class="net-card">
+              <div class="plat-top">
+                <div>
+                  <h3>R A I — Radio Alliance Inter</h3>
+                  <p class="role" data-en="News, sport, culture and community — broadcasting since 2018" data-fr="Infos, sport, culture et communauté — en ondes depuis 2018">News, sport, culture and community — broadcasting since 2018</p>
+                </div>
+                <span class="badge" data-en="Founding" data-fr="Fondateur">Founding</span>
+              </div>
+              <div class="big">78,000<small data-en="Facebook followers" data-fr="Abonnés Facebook">Facebook followers</small></div>
+              <ul class="channels">
+                <li><span>Facebook</span><span>R A I</span></li>
+                <li><span>Instagram</span><span>@radioallianceinter</span></li>
+                <li><span>YouTube</span><span>Radio Alliance Inter</span></li>
+                <li><span data-en="Based in" data-fr="Basée à">Based in</span><span>New York, NY</span></li>
+              </ul>
+            </article>
+            <article class="net-card">
+              <div class="plat-top">
+                <div>
+                  <h3>Max Reports</h3>
+                  <p class="role" data-en="Cultural journalism, interviews and photography" data-fr="Journalisme culturel, interviews et photographie">Cultural journalism, interviews and photography</p>
+                </div>
+                <span class="badge" data-en="Partner" data-fr="Partenaire">Partner</span>
+              </div>
+              <div class="big">94,000<small data-en="Facebook followers" data-fr="Abonnés Facebook">Facebook followers</small></div>
+              <ul class="channels">
+                <li><span>Facebook</span><span>Max Reports</span></li>
+                <li><span data-en="Known for" data-fr="Reconnu pour">Known for</span><span data-en="Artist interviews" data-fr="Interviews d'artistes">Artist interviews</span></li>
+              </ul>
+            </article>
+            <article class="net-card">
+              <div class="plat-top">
+                <div>
+                  <h3>Marco Antidote#10</h3>
+                  <p class="role" data-en="Music and events promotion — PMI Live" data-fr="Promotion musicale et événementielle — PMI Live">Music and events promotion — PMI Live</p>
+                </div>
+                <span class="badge" data-en="Partner" data-fr="Partenaire">Partner</span>
+              </div>
+              <div class="big">29,000<small data-en="Facebook followers" data-fr="Abonnés Facebook">Facebook followers</small></div>
+              <ul class="channels">
+                <li><span>Facebook</span><span>Marco Antidote#10</span></li>
+                <li><span data-en="Based in" data-fr="Basé à">Based in</span><span>New City, NY</span></li>
+              </ul>
+            </article>
+          </div>
+          <p class="net-note" data-en="Combined Facebook audience at launch: 201,000+ followers — before counting Instagram, YouTube and the live audiences each platform reaches daily. New platforms join under the same admission agreement, and every new member increases the value of your campaign." data-fr="Audience Facebook combinée au lancement : plus de 201 000 abonnés — sans compter Instagram, YouTube et les audiences en direct que chaque plateforme touche chaque jour. De nouvelles plateformes rejoignent le réseau sous le même contrat d'adhésion, et chaque nouveau membre augmente la valeur de votre campagne.">Combined Facebook audience at launch: 201,000+ followers — before counting Instagram, YouTube and the live audiences each platform reaches daily. New platforms join under the same admission agreement, and every new member increases the value of your campaign.</p>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="block exp" id="experience">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="kicker" data-en="Experience" data-fr="Expérience">Experience</p>
+            <h2 data-en="Brands that trusted us" data-fr="Des marques qui nous ont fait confiance">Brands that trusted us</h2>
+            <p data-en="Alliance Media Group is new — the experience behind it is not. Since 2018, our founding platform R A I — Radio Alliance Inter has sold and delivered advertising campaigns for companies in Haiti and Chile. These brands put their promotion in our hands." data-fr="Alliance Media Group est nouveau — l'expérience derrière, non. Depuis 2018, notre plateforme fondatrice R A I — Radio Alliance Inter vend et réalise des campagnes publicitaires pour des entreprises en Haïti et au Chili. Ces marques nous ont confié leur promotion.">Alliance Media Group is new — the experience behind it is not. Since 2018, our founding platform R A I — Radio Alliance Inter has sold and delivered advertising campaigns for companies in Haiti and Chile. These brands put their promotion in our hands.</p>
+          </div>
+          <div class="logo-wall">
+            <div class="logo-tile"><img src="assets/logo-natcom.png" alt="Natcom Haiti logo" width="564" height="180" /></div>
+            <div class="logo-tile"><img src="assets/logo-digicel.png" alt="Digicel logo" width="900" height="500" /></div>
+            <div class="logo-tile fill"><img src="assets/logo-napo.jpg" alt="Napo Depot logo on the company's business card" width="520" height="200" /></div>
+            <div class="logo-tile dark"><img src="assets/logo-klass.jpg" alt="Klass logo" width="512" height="512" /></div>
+            <div class="logo-tile name-tile">
+              <span class="t-name">JOHNNY DEPOT</span>
+              <span class="t-sub" data-en="Lo Valledor · Santiago" data-fr="Lo Valledor · Santiago">Lo Valledor · Santiago</span>
+            </div>
+          </div>
+          <div class="exp-list">
+            <div class="exp-row">
+              <span class="yr">2019</span>
+              <span class="co">Natcom<small data-en="Telecom · Haiti" data-fr="Télécom · Haïti">Telecom · Haiti</small></span>
+              <p data-en="Advertising contract with R A I — renewed in June 2019 — promoting Natcom's services to the Haitian community audience." data-fr="Contrat publicitaire avec R A I — renouvelé en juin 2019 — pour promouvoir les services de Natcom auprès de l'audience de la communauté haïtienne.">Advertising contract with R A I — renewed in June 2019 — promoting Natcom's services to the Haitian community audience.</p>
+            </div>
+            <div class="exp-row">
+              <span class="yr">2021</span>
+              <span class="co">Digicel International<small data-en="Telecom · Caribbean" data-fr="Télécom · Caraïbes">Telecom · Caribbean</small></span>
+              <p data-en="Promotion of Digicel International's top-up offers to Haiti, including its 2X and 3X bonus campaigns." data-fr="Promotion des offres de recharge internationale de Digicel vers Haïti, dont ses campagnes bonus 2X et 3X.">Promotion of Digicel International's top-up offers to Haiti, including its 2X and 3X bonus campaigns.</p>
+            </div>
+            <div class="exp-row">
+              <span class="yr">2019</span>
+              <span class="co">Napo Dépôt<small data-en="Haitian products · Santiago, Chile" data-fr="Produits haïtiens · Santiago, Chili">Haitian products · Santiago, Chile</small></span>
+              <p data-en="Advertising contract signed in October 2019 with the depot of Jhonson Napoleon." data-fr="Contrat publicitaire signé en octobre 2019 avec le dépôt de Jhonson Napoleon.">Advertising contract signed in October 2019 with the depot of Jhonson Napoleon.</p>
+            </div>
+            <div class="exp-row">
+              <span class="yr">2019</span>
+              <span class="co">Klass<small data-en="Music · Haiti" data-fr="Musique · Haïti">Music · Haiti</small></span>
+              <p data-en="Promotion of the «Ret Nan Liy Ou» album-release concert at Bar Candela, Curicó, in September 2019." data-fr="Promotion du concert de lancement de l'album « Ret Nan Liy Ou » au Bar Candela, à Curicó, en septembre 2019.">Promotion of the «Ret Nan Liy Ou» album-release concert at Bar Candela, Curicó, in September 2019.</p>
+            </div>
+            <div class="exp-row">
+              <span class="yr">2019</span>
+              <span class="co">Johnny Depot<small data-en="Haitian products · Lo Valledor, Santiago" data-fr="Produits haïtiens · Lo Valledor, Santiago">Haitian products · Lo Valledor, Santiago</small></span>
+              <p data-en="Promotion for the Haitian products store of «Rey Jhonny Alexis» at the Lo Valledor market in Santiago, Chile." data-fr="Promotion pour la boutique de produits haïtiens de « Rey Jhonny Alexis » au marché Lo Valledor, à Santiago, au Chili.">Promotion for the Haitian products store of «Rey Jhonny Alexis» at the Lo Valledor market in Santiago, Chile.</p>
+            </div>
+          </div>
+          <p class="exp-note" data-en="All logos are the property of their respective owners and appear here to document campaigns delivered by R A I — Radio Alliance Inter." data-fr="Tous les logos sont la propriété de leurs détenteurs respectifs et figurent ici pour documenter les campagnes réalisées par R A I — Radio Alliance Inter.">All logos are the property of their respective owners and appear here to document campaigns delivered by R A I — Radio Alliance Inter.</p>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="block alt" id="services">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="kicker" data-en="For brands" data-fr="Pour les entreprises">For brands</p>
+            <h2 data-en="What your company can book" data-fr="Ce que votre entreprise peut réserver">What your company can book</h2>
+            <p data-en="Formats are coordinated by the agency and published by every platform in the network on the agreed dates. Pricing is quoted per campaign — tell us your product and your goal, and we build the package." data-fr="Les formats sont coordonnés par l'agence et publiés par toutes les plateformes du réseau aux dates convenues. Les tarifs sont établis par campagne — dites-nous votre produit et votre objectif, et nous construisons le forfait.">Formats are coordinated by the agency and published by every platform in the network on the agreed dates. Pricing is quoted per campaign — tell us your product and your goal, and we build the package.</p>
+          </div>
+          <div class="svc-list">
+            <div class="svc">
+              <div class="n">01</div>
+              <h3 data-en="Network-wide post" data-fr="Publication sur tout le réseau">Network-wide post</h3>
+              <p data-en="Your product or service presented on every platform of the network — post, reel or video — visible for a minimum of 30 days on each page." data-fr="Votre produit ou service présenté sur toutes les plateformes du réseau — publication, reel ou vidéo — visible au minimum 30 jours sur chaque page.">Your product or service presented on every platform of the network — post, reel or video — visible for a minimum of 30 days on each page.</p>
+            </div>
+            <div class="svc">
+              <div class="n">02</div>
+              <h3 data-en="Campaign week" data-fr="Semaine de campagne">Campaign week</h3>
+              <p data-en="A coordinated sequence across the network: launch post, reminders, stories and a closing push — one message, repeated by every voice of the network during the same week." data-fr="Une séquence coordonnée sur tout le réseau : publication de lancement, rappels, stories et relance finale — un seul message, répété par toutes les voix du réseau pendant la même semaine.">A coordinated sequence across the network: launch post, reminders, stories and a closing push — one message, repeated by every voice of the network during the same week.</p>
+            </div>
+            <div class="svc">
+              <div class="n">03</div>
+              <h3 data-en="Monthly sponsorship" data-fr="Parrainage mensuel">Monthly sponsorship</h3>
+              <p data-en="Your brand attached to the network's regular programming for a full month — recurring mentions, pinned placements and presence in live broadcasts." data-fr="Votre marque associée aux programmes réguliers du réseau pendant un mois complet — mentions récurrentes, emplacements épinglés et présence dans les émissions en direct.">Your brand attached to the network's regular programming for a full month — recurring mentions, pinned placements and presence in live broadcasts.</p>
+            </div>
+            <div class="svc">
+              <div class="n">04</div>
+              <h3 data-en="Live &amp; interview features" data-fr="Directs et interviews">Live &amp; interview features</h3>
+              <p data-en="Product presentations inside live shows and interviews on the network's platforms — the format this audience watches longest and shares most." data-fr="Présentations de produits dans les émissions en direct et les interviews des plateformes du réseau — le format que cette audience regarde le plus longtemps et partage le plus.">Product presentations inside live shows and interviews on the network's platforms — the format this audience watches longest and shares most.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="block" id="how">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="kicker" data-en="How it works" data-fr="Comment ça marche">How it works</p>
+            <h2 data-en="From brief to published, in three steps" data-fr="Du brief à la publication, en trois étapes">From brief to published, in three steps</h2>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <p class="step-n" data-en="Step 1" data-fr="Étape 1">Step 1</p>
+              <h3 data-en="You send the brief" data-fr="Vous envoyez le brief">You send the brief</h3>
+              <p data-en="Your product, your message, your dates. We confirm the campaign schedule and the price in a single written proposal — no platform-by-platform negotiation." data-fr="Votre produit, votre message, vos dates. Nous confirmons le calendrier de campagne et le prix dans une seule proposition écrite — sans négociation plateforme par plateforme.">Your product, your message, your dates. We confirm the campaign schedule and the price in a single written proposal — no platform-by-platform negotiation.</p>
+            </div>
+            <div class="step">
+              <p class="step-n" data-en="Step 2" data-fr="Étape 2">Step 2</p>
+              <h3 data-en="The network publishes" data-fr="Le réseau publie">The network publishes</h3>
+              <p data-en="Every registered platform publishes your campaign in the agreed format, on the agreed date, and keeps it visible for at least 30 days. You receive the link to each publication." data-fr="Chaque plateforme inscrite publie votre campagne dans le format convenu, à la date convenue, et la maintient visible au moins 30 jours. Vous recevez le lien de chaque publication.">Every registered platform publishes your campaign in the agreed format, on the agreed date, and keeps it visible for at least 30 days. You receive the link to each publication.</p>
+            </div>
+            <div class="step">
+              <p class="step-n" data-en="Step 3" data-fr="Étape 3">Step 3</p>
+              <h3 data-en="You see the results" data-fr="Vous voyez les résultats">You see the results</h3>
+              <p data-en="One report for the whole campaign: links, reach and engagement from every platform, gathered by the agency. One invoice, one contact, full traceability." data-fr="Un seul rapport pour toute la campagne : liens, portée et engagement de chaque plateforme, réunis par l'agence. Une facture, un contact, une traçabilité complète.">One report for the whole campaign: links, reach and engagement from every platform, gathered by the agency. One invoice, one contact, full traceability.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTORS -->
+      <section class="block alt" id="audience">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="kicker" data-en="The audience" data-fr="L'audience">The audience</p>
+            <h2 data-en="An audience that buys across borders" data-fr="Une audience qui achète au-delà des frontières">An audience that buys across borders</h2>
+            <p data-en="The Haitian diaspora sends money home, tops up phones, ships food and goods, books travel and supports family in Haiti every single week. If your company serves that flow, this network speaks to your customers in their language, on the pages they open every day." data-fr="La diaspora haïtienne envoie de l'argent au pays, recharge des téléphones, expédie nourriture et marchandises, réserve des voyages et soutient la famille en Haïti chaque semaine. Si votre entreprise sert ces flux, ce réseau parle à vos clients dans leur langue, sur les pages qu'ils ouvrent chaque jour.">The Haitian diaspora sends money home, tops up phones, ships food and goods, books travel and supports family in Haiti every single week. If your company serves that flow, this network speaks to your customers in their language, on the pages they open every day.</p>
+          </div>
+          <div class="sectors">
+            <span data-en="Money transfer &amp; remittances" data-fr="Transferts d'argent">Money transfer &amp; remittances</span>
+            <span data-en="Telecom &amp; mobile top-ups" data-fr="Télécom et recharges mobiles">Telecom &amp; mobile top-ups</span>
+            <span data-en="Food &amp; shipping to Haiti" data-fr="Alimentation et expéditions vers Haïti">Food &amp; shipping to Haiti</span>
+            <span data-en="Airlines &amp; travel" data-fr="Compagnies aériennes et voyages">Airlines &amp; travel</span>
+            <span data-en="Events &amp; entertainment" data-fr="Événements et divertissement">Events &amp; entertainment</span>
+            <span data-en="Local services in the U.S." data-fr="Services locaux aux États-Unis">Local services in the U.S.</span>
+            <span data-en="Education &amp; community" data-fr="Éducation et communauté">Education &amp; community</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOR MEDIA -->
+      <section class="block" id="media">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="kicker" data-en="For media platforms" data-fr="Pour les plateformes médias">For media platforms</p>
+            <h2 data-en="Run a page? Put it to work." data-fr="Vous gérez une page ? Mettez-la au travail.">Run a page? Put it to work.</h2>
+            <p data-en="Media platforms join the network under one standard admission agreement — the same terms for everyone. The agency brings the clients; you publish; you keep the majority of every campaign." data-fr="Les plateformes médias rejoignent le réseau sous un seul contrat d'adhésion standard — les mêmes conditions pour tous. L'agence apporte les clients ; vous publiez ; vous gardez la majorité de chaque campagne.">Media platforms join the network under one standard admission agreement — the same terms for everyone. The agency brings the clients; you publish; you keep the majority of every campaign.</p>
+          </div>
+          <div class="media-split">
+            <ul class="terms">
+              <li>
+                <span class="t-num">70%</span>
+                <p><strong data-en="goes to your platform" data-fr="revient à votre plateforme">goes to your platform</strong><span data-en="Of every amount the agency collects from a client for a campaign published on the network, 70% belongs to the platforms — shared in proportion to reach when several platforms run the same campaign." data-fr="De chaque montant que l'agence perçoit d'un client pour une campagne publiée sur le réseau, 70 % reviennent aux plateformes — répartis au prorata de la portée quand plusieurs plateformes diffusent la même campagne.">Of every amount the agency collects from a client for a campaign published on the network, 70% belongs to the platforms — shared in proportion to reach when several platforms run the same campaign.</span></p>
+              </li>
+              <li>
+                <span class="t-num" data-en="7 days" data-fr="7 jours">7 days</span>
+                <p><strong data-en="to get paid" data-fr="pour être payé">to get paid</strong><span data-en="The agency pays your share within 7 days of receiving the client's payment, by the method you declare in the agreement." data-fr="L'agence verse votre part dans les 7 jours suivant la réception du paiement du client, par le moyen que vous déclarez dans le contrat.">The agency pays your share within 7 days of receiving the client's payment, by the method you declare in the agreement.</span></p>
+              </li>
+              <li>
+                <span class="t-num" data-en="30 days" data-fr="30 jours">30 days</span>
+                <p><strong data-en="minimum visibility" data-fr="de visibilité minimale">minimum visibility</strong><span data-en="Each campaign you accept stays published and visible for at least 30 days, and you send the agency the publication link within 24 hours." data-fr="Chaque campagne acceptée reste publiée et visible au moins 30 jours, et vous envoyez à l'agence le lien de publication sous 24 heures.">Each campaign you accept stays published and visible for at least 30 days, and you send the agency the publication link within 24 hours.</span></p>
+              </li>
+              <li>
+                <span class="t-num">0</span>
+                <p><strong data-en="exclusivity" data-fr="exclusivité">exclusivity</strong><span data-en="None. You stay free to sell your own advertising. The agency earns only from the clients and campaigns it brings. You may decline a campaign for legitimate cause with 48 hours' notice." data-fr="Aucune. Vous restez libre de vendre votre propre publicité. L'agence ne gagne que sur les clients et campagnes qu'elle apporte. Vous pouvez refuser une campagne pour un motif légitime avec un préavis de 48 heures.">None. You stay free to sell your own advertising. The agency earns only from the clients and campaigns it brings. You may decline a campaign for legitimate cause with 48 hours' notice.</span></p>
+              </li>
+              <li>
+                <span class="t-num" data-en="12 mo" data-fr="12 mois">12 mo</span>
+                <p><strong data-en="term, renewable" data-fr="de durée, renouvelable">term, renewable</strong><span data-en="The agreement runs 12 months and renews automatically. Either side may leave with 30 days' written notice; campaigns already paid are completed as agreed." data-fr="Le contrat dure 12 mois et se renouvelle automatiquement. Chaque partie peut le quitter avec un préavis écrit de 30 jours ; les campagnes déjà payées sont menées à terme comme convenu.">The agreement runs 12 months and renews automatically. Either side may leave with 30 days' written notice; campaigns already paid are completed as agreed.</span></p>
+              </li>
+            </ul>
+            <aside class="contract-box">
+              <h3 data-en="The admission agreement" data-fr="Le contrat d'adhésion">The admission agreement</h3>
+              <p data-en="Read the full agreement before you sign — thirteen clauses, plain language, governed by the laws of the State of New York. Download it, fill in your platform's details, and send it back signed." data-fr="Lisez le contrat complet avant de signer — treize clauses, en langage clair, régi par les lois de l'État de New York. Téléchargez-le, remplissez les informations de votre plateforme et renvoyez-le signé.">Read the full agreement before you sign — thirteen clauses, plain language, governed by the laws of the State of New York. Download it, fill in your platform's details, and send it back signed.</p>
+              <a class="btn btn-gold" href="assets/contract-adhesion-EN.pdf" download data-en="Download the agreement (English, PDF)" data-fr="Télécharger le contrat (anglais, PDF)">Download the agreement (English, PDF)</a>
+              <a class="btn btn-ghost" href="assets/contract-adhesion-FR.pdf" download data-en="Download the agreement (French, PDF)" data-fr="Télécharger le contrat (français, PDF)">Download the agreement (French, PDF)</a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="block alt" id="contact">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="kicker" data-en="Contact" data-fr="Contact">Contact</p>
+            <h2 data-en="Request a quote" data-fr="Demander un devis">Request a quote</h2>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-info">
+              <p data-en="Tell us about your product and the audience you want to reach. We reply with a campaign proposal and a price — one agreement, the whole network." data-fr="Parlez-nous de votre produit et de l'audience que vous voulez atteindre. Nous répondons avec une proposition de campagne et un prix — un seul accord, tout le réseau.">Tell us about your product and the audience you want to reach. We reply with a campaign proposal and a price — one agreement, the whole network.</p>
+              <p data-en="Media platforms that want to join the network can write to the same address — send your page links and your follower counts." data-fr="Les plateformes médias qui veulent rejoindre le réseau peuvent écrire à la même adresse — envoyez les liens de vos pages et vos nombres d'abonnés.">Media platforms that want to join the network can write to the same address — send your page links and your follower counts.</p>
+              <p><a class="mail-link" href="mailto:radioallianceinter@gmail.com">radioallianceinter@gmail.com</a></p>
+              <p data-en="Alliance Media Group · New York, U.S.A." data-fr="Alliance Media Group · New York, É.-U.">Alliance Media Group · New York, U.S.A.</p>
+            </div>
+            <form class="quote" id="quote-form">
+              <div class="form-2col">
+                <label>
+                  <span data-en="Your name" data-fr="Votre nom">Your name</span>
+                  <input type="text" id="q-name" autocomplete="name" required />
+                </label>
+                <label>
+                  <span data-en="Company / brand" data-fr="Entreprise / marque">Company / brand</span>
+                  <input type="text" id="q-company" autocomplete="organization" required />
+                </label>
+              </div>
+              <label>
+                <span data-en="Product or service to promote" data-fr="Produit ou service à promouvoir">Product or service to promote</span>
+                <input type="text" id="q-product" required />
+              </label>
+              <label>
+                <span data-en="Format you are interested in" data-fr="Format qui vous intéresse">Format you are interested in</span>
+                <select id="q-format">
+                  <option value="Network-wide post" data-en="Network-wide post" data-fr="Publication sur tout le réseau">Network-wide post</option>
+                  <option value="Campaign week" data-en="Campaign week" data-fr="Semaine de campagne">Campaign week</option>
+                  <option value="Monthly sponsorship" data-en="Monthly sponsorship" data-fr="Parrainage mensuel">Monthly sponsorship</option>
+                  <option value="Live & interview features" data-en="Live &amp; interview features" data-fr="Directs et interviews">Live &amp; interview features</option>
+                  <option value="Not sure yet" data-en="Not sure yet — advise me" data-fr="Pas encore sûr — conseillez-moi">Not sure yet — advise me</option>
+                </select>
+              </label>
+              <label>
+                <span data-en="Message" data-fr="Message">Message</span>
+                <textarea id="q-message"></textarea>
+              </label>
+              <button class="btn btn-gold" type="submit" data-en="Send by email" data-fr="Envoyer par e-mail">Send by email</button>
+              <p class="form-note" data-en="The button opens your email app with the request already written — nothing is sent until you press send there." data-fr="Le bouton ouvre votre application e-mail avec la demande déjà rédigée — rien n'est envoyé tant que vous n'appuyez pas sur envoyer là-bas.">The button opens your email app with the request already written — nothing is sent until you press send there.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap foot-in">
+        <span class="fbrand-wrap">
+          <img class="flogo" src="assets/logo-amg-640.png" alt="" width="640" height="640" />
+          <span class="fbrand">Alliance <em>Media</em> Group</span>
+        </span>
+        <p data-en="New York, U.S.A. · Founded 2026" data-fr="New York, É.-U. · Fondé en 2026">New York, U.S.A. · Founded 2026</p>
+        <p data-en="Network figures declared by each platform, November 2026." data-fr="Chiffres du réseau déclarés par chaque plateforme, novembre 2026.">Network figures declared by each platform, November 2026.</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var EMAIL = "radioallianceinter@gmail.com";
+        var current = "en";
+
+        var strings = {
+          en: {
+            subject: "Quote request — Alliance Media Group",
+            labels: { name: "Name", company: "Company / brand", product: "Product or service", format: "Format", message: "Message" }
+          },
+          fr: {
+            subject: "Demande de devis — Alliance Media Group",
+            labels: { name: "Nom", company: "Entreprise / marque", product: "Produit ou service", format: "Format", message: "Message" }
+          }
+        };
+
+        function setLang(lang) {
+          current = lang;
+          document.documentElement.lang = lang;
+          document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+          document.getElementById("lang-fr").setAttribute("aria-pressed", lang === "fr" ? "true" : "false");
+          var nodes = document.querySelectorAll("[data-en]");
+          for (var i = 0; i < nodes.length; i++) {
+            var val = nodes[i].getAttribute("data-" + lang);
+            if (val !== null) nodes[i].innerHTML = val;
+          }
+        }
+
+        document.getElementById("lang-en").addEventListener("click", function () { setLang("en"); });
+        document.getElementById("lang-fr").addEventListener("click", function () { setLang("fr"); });
+
+        document.getElementById("quote-form").addEventListener("submit", function (e) {
+          e.preventDefault();
+          var L = strings[current].labels;
+          var lines = [
+            L.name + ": " + document.getElementById("q-name").value,
+            L.company + ": " + document.getElementById("q-company").value,
+            L.product + ": " + document.getElementById("q-product").value,
+            L.format + ": " + document.getElementById("q-format").value
+          ];
+          var msg = document.getElementById("q-message").value.trim();
+          if (msg) lines.push("", L.message + ":", msg);
+          var href = "mailto:" + EMAIL +
+            "?subject=" + encodeURIComponent(strings[current].subject) +
+            "&body=" + encodeURIComponent(lines.join("\n"));
+          window.location.href = href;
+        });
+      })();
+    </script>
+  </body>
+</html>
